@@ -2063,6 +2063,42 @@ curl http://deploy-host-2/health</code></pre>
       });
     })();
 
+
+    // ===== Study: スマホ表示のときだけ、分野ごとに折りたためる =====
+    (function () {
+      var mq = window.matchMedia('(max-width: 768px)');
+      document.querySelectorAll('.study-cat').forEach(function (cat) {
+        var title = cat.querySelector('.study-cat-title');
+        var chips = cat.querySelector('.study-chips');
+        if (!title || !chips) return;
+        var count = chips.querySelectorAll('.study-chip').length;
+        var badge = document.createElement('span');
+        badge.className = 'study-toggle';
+        badge.setAttribute('aria-hidden', 'true');
+        badge.textContent = count;
+        title.appendChild(badge);
+        title.setAttribute('role', 'button');
+        title.setAttribute('tabindex', '0');
+        // スマホではデフォルトで折りたたみ（PCでは .collapsed は効かない）
+        cat.classList.add('collapsed');
+        function sync() {
+          var open = !mq.matches || !cat.classList.contains('collapsed');
+          title.setAttribute('aria-expanded', open ? 'true' : 'false');
+        }
+        function toggle() {
+          if (!mq.matches) return;
+          cat.classList.toggle('collapsed');
+          sync();
+        }
+        sync();
+        if (mq.addEventListener) mq.addEventListener('change', sync);
+        title.addEventListener('click', toggle);
+        title.addEventListener('keydown', function (e) {
+          if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(); }
+        });
+      });
+    })();
+
     // ===== 最終更新日の自動表示（外部通信なし） =====
     // ブラウザがページを読み込む際に受け取る Last-Modified 情報を使用します。
     // GitHubにpushしてサイトが更新されるたびに、この日付も自動で変わります。
