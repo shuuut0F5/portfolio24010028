@@ -46,8 +46,8 @@
       <a href="#home" class="logo">Shuto Fukuda</a>
       <nav>
         <a href="#about">About</a>
+        <a href="#works">Works</a>
         <a href="#study">Study</a>
-        <a href="#works">works</a>
         <a href="#contact">Contact</a>
       </nav>
     </div>
@@ -63,7 +63,7 @@
           <h1 class="hero-title">Shuto Fukuda</h1>
           <div class="hero-title-bg"></div>
         </div>
-        <p class="hero-role">インフラエンジニア志望</p>
+        <p class="hero-role"><span class="hero-target">志望職種</span>インフラエンジニア</p>
         <p class="hero-subtitle">Saitama IT ＆ Web College / Student</p>
       </div>
     </section>
@@ -111,261 +111,6 @@
             </dl>
           </div>
         </div>
-      </div>
-    </section>
-
-    <!-- Study Section -->
-    <section class="section-grid" id="study">
-      <div class="section-left">
-        <h2 class="section-title">Study</h2>
-      </div>
-      <div class="section-right">
-
-        <!-- 学年切り替えボタン -->
-        <div class="tabs-wrapper">
-          <div class="tab-buttons study-tabs">
-            <button class="tab-btn active" onclick="switchTab(event, 'study-y1')">1年次</button>
-            <button class="tab-btn" onclick="switchTab(event, 'study-y2')">2年次</button>
-            <button class="tab-btn" onclick="switchTab(event, 'study-y3')">3年次</button>
-            <button class="tab-btn" onclick="switchTab(event, 'study-y4')">4年次</button>
-          </div>
-        </div>
-
-        <div id="study-y1" class="tab-content active">
-          <div class="study-summary">
-            <h3>1年次</h3>
-            <span class="study-count">14科目</span>
-          </div>
-          <p class="study-legend">青いラインは、インフラ志望に直結する科目です</p>
-          <div class="study-group">
-            <h4 class="study-group-title">インフラ・ネットワーク</h4>
-            <div class="study-items">
-              <div class="study-item infra">
-                <span class="study-name">ネットワーク</span>
-                <div class="study-tags"><span class="tech-badge">OSI参照モデル</span><span class="tech-badge">機器</span><span class="tech-badge">プロトコル</span></div>
-              </div>
-              <div class="study-item infra">
-                <span class="study-name">情報セキュリティ</span>
-                <div class="study-tags"><span class="tech-badge">サイバー攻撃手法</span><span class="tech-badge">脆弱性</span></div>
-              </div>
-              <div class="study-item infra">
-                <span class="study-name">Linux</span>
-                <div class="study-tags"><span class="tech-badge">コマンド操作</span><span class="tech-badge">AWS</span><span class="tech-badge">サーバ構築</span></div>
-              </div>
-            </div>
-          </div>
-          <div class="study-group">
-            <h4 class="study-group-title">プログラミング・Web</h4>
-            <div class="study-items">
-              <div class="study-item">
-                <span class="study-name">Web技術</span>
-                <div class="study-tags"><span class="tech-badge">HTML</span><span class="tech-badge">CSS</span><span class="tech-badge">JavaScript</span></div>
-              </div>
-              <div class="study-item">
-                <span class="study-name">プログラミング基礎</span>
-                <div class="study-tags"><span class="tech-badge">Python</span></div>
-              </div>
-              <div class="study-item">
-                <span class="study-name">オブジェクト指向プログラミング</span>
-                <div class="study-tags"><span class="tech-badge">Python</span></div>
-              </div>
-              <div class="study-item">
-                <span class="study-name">アルゴリズムとデータ構造</span>
-                <div class="study-tags"><span class="tech-badge">探索アルゴリズム</span></div>
-              </div>
-            </div>
-          </div>
-          <div class="study-group">
-            <h4 class="study-group-title">データ・データベース</h4>
-            <div class="study-items">
-              <div class="study-item">
-                <span class="study-name">データベース</span>
-                <div class="study-tags"><span class="tech-badge">MySQL</span><span class="tech-badge">正規化</span></div>
-              </div>
-              <div class="study-item">
-                <span class="study-name">ビジネス統計</span>
-                <div class="study-tags"><span class="tech-badge">データの可視化</span><span class="tech-badge">回帰分析</span></div>
-              </div>
-            </div>
-          </div>
-          <div class="study-group">
-            <h4 class="study-group-title">開発・IoT</h4>
-            <div class="study-items">
-              <div class="study-item">
-                <span class="study-name">システム開発概念</span>
-                <div class="study-tags"><span class="tech-badge">要件定義</span><span class="tech-badge">設計</span><span class="tech-badge">開発</span></div>
-              </div>
-              <div class="study-item">
-                <span class="study-name">IoT技術</span>
-                <div class="study-tags"><span class="tech-badge">デバイス</span></div>
-              </div>
-            </div>
-          </div>
-          <div class="study-group">
-            <h4 class="study-group-title">ビジネス・一般</h4>
-            <div class="study-items">
-              <div class="study-item">
-                <span class="study-name">企業経営と情報システム戦略</span>
-                <div class="study-tags"><span class="tech-badge">マネジメント</span></div>
-              </div>
-              <div class="study-item">
-                <span class="study-name">インターネット関連法</span>
-                <div class="study-tags"><span class="tech-badge">著作権</span><span class="tech-badge">個人情報</span><span class="tech-badge">憲法</span></div>
-              </div>
-              <div class="study-item">
-                <span class="study-name">Office</span>
-                <div class="study-tags"><span class="tech-badge">Word</span><span class="tech-badge">Excel</span></div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div id="study-y2" class="tab-content">
-          <div class="study-summary">
-            <h3>2年次</h3>
-            <span class="study-count">12科目</span>
-          </div>
-          <p class="study-legend">青いラインは、インフラ志望に直結する科目です</p>
-          <div class="study-group">
-            <h4 class="study-group-title">クラウド・セキュリティ</h4>
-            <div class="study-items">
-              <div class="study-item infra">
-                <span class="study-name">クラウド開発</span>
-                <div class="study-tags"><span class="tech-badge">AWS</span></div>
-              </div>
-              <div class="study-item infra">
-                <span class="study-name">セキュア開発</span>
-                <div class="study-tags"><span class="tech-badge">サイバー攻撃</span><span class="tech-badge">対策</span></div>
-              </div>
-            </div>
-          </div>
-          <div class="study-group">
-            <h4 class="study-group-title">アプリ・IoT開発</h4>
-            <div class="study-items">
-              <div class="study-item">
-                <span class="study-name">Webアプリケーション</span>
-                <div class="study-tags"><span class="tech-badge">Node.js</span></div>
-              </div>
-              <div class="study-item">
-                <span class="study-name">WebAPI</span>
-                <div class="study-tags"><span class="tech-badge">HTTP</span><span class="tech-badge">API</span></div>
-              </div>
-              <div class="study-item">
-                <span class="study-name">モバイルアプリ開発</span>
-                <div class="study-tags"><span class="tech-badge">iOSアプリ</span><span class="tech-badge">Swift</span></div>
-              </div>
-              <div class="study-item">
-                <span class="study-name">IoT開発</span>
-                <div class="study-tags"><span class="tech-badge">Raspberry Pi</span></div>
-              </div>
-              <div class="study-item">
-                <span class="study-name">ロボティクス</span>
-                <div class="study-tags"><span class="tech-badge">ロボット</span><span class="tech-badge">電子回路</span></div>
-              </div>
-            </div>
-          </div>
-          <div class="study-group">
-            <h4 class="study-group-title">設計・開発手法</h4>
-            <div class="study-items">
-              <div class="study-item">
-                <span class="study-name">UML</span>
-                <div class="study-tags"><span class="tech-badge">ユースケース図</span><span class="tech-badge">クラス図</span><span class="tech-badge">シーケンス図</span></div>
-              </div>
-              <div class="study-item">
-                <span class="study-name">テスト技法</span>
-                <div class="study-tags"><span class="tech-badge">draw.io</span></div>
-              </div>
-              <div class="study-item">
-                <span class="study-name">アジャイル開発</span>
-                <div class="study-tags"><span class="tech-badge">アジャイル手法</span><span class="tech-badge">スクラム</span></div>
-              </div>
-            </div>
-          </div>
-          <div class="study-group">
-            <h4 class="study-group-title">自動化・ビジネススキル</h4>
-            <div class="study-items">
-              <div class="study-item">
-                <span class="study-name">RPA</span>
-                <div class="study-tags"><span class="tech-badge">Power Automate Desktop</span><span class="tech-badge">自動化</span></div>
-              </div>
-              <div class="study-item">
-                <span class="study-name">コンセプチュアルスキル</span>
-                <div class="study-tags"><span class="tech-badge">ロジカルシンキング</span></div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div id="study-y3" class="tab-content">
-          <div class="study-summary">
-            <h3>3年次</h3>
-            <span class="study-count">9科目</span>
-          </div>
-          <div class="study-group">
-            <h4 class="study-group-title">プロジェクトマネジメント</h4>
-            <div class="study-items">
-              <div class="study-item">
-                <span class="study-name">プロジェクト管理ツール実習</span>
-                <div class="study-tags"><span class="tech-badge">WBS</span></div>
-              </div>
-              <div class="study-item">
-                <span class="study-name">プロジェクトマネジメント概論・各論</span>
-                <div class="study-tags"><span class="tech-badge">基礎知識</span><span class="tech-badge">PMBOK</span></div>
-              </div>
-              <div class="study-item">
-                <span class="study-name">プロジェクトマネジメント実践演習</span>
-                <div class="study-tags"><span class="tech-badge">ポートフォリオ</span></div>
-              </div>
-            </div>
-          </div>
-          <div class="study-group">
-            <h4 class="study-group-title">データ・AI</h4>
-            <div class="study-items">
-              <div class="study-item">
-                <span class="study-name">データベース実習</span>
-                <div class="study-tags"><span class="tech-badge">論理設計</span><span class="tech-badge">物理設計</span><span class="tech-badge">正規化</span></div>
-              </div>
-              <div class="study-item">
-                <span class="study-name">機械学習と深層学習理論</span>
-                <div class="study-tags"><span class="tech-badge">人工知能</span><span class="tech-badge">機械学習</span></div>
-              </div>
-              <div class="study-item">
-                <span class="study-name">データ可視化</span>
-                <div class="study-tags"><span class="tech-badge">Google Colab</span></div>
-              </div>
-            </div>
-          </div>
-          <div class="study-group">
-            <h4 class="study-group-title">チーム開発・実践</h4>
-            <div class="study-items">
-              <div class="study-item">
-                <span class="study-name">開発プロジェクト実習</span>
-                <div class="study-tags"><span class="tech-badge">チーム開発</span></div>
-              </div>
-              <div class="study-item">
-                <span class="study-name">企業連携プロジェクト実習</span>
-                <div class="study-tags"><span class="tech-badge">チーム開発</span></div>
-              </div>
-            </div>
-          </div>
-          <div class="study-group">
-            <h4 class="study-group-title">ビジネス創出</h4>
-            <div class="study-items">
-              <div class="study-item">
-                <span class="study-name">ビジネス創出応用</span>
-                <div class="study-tags"><span class="tech-badge">KJ法</span><span class="tech-badge">ロジックツリー</span><span class="tech-badge">5WHYs</span></div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div id="study-y4" class="tab-content">
-          <div class="study-card upcoming">
-            <h3>4年次</h3>
-            <p class="study-upcoming">これから学習予定です。学習が進み次第、随時追加します。</p>
-          </div>
-        </div>
-
       </div>
     </section>
 
@@ -1791,6 +1536,133 @@ curl http://deploy-host-2/health</code></pre>
         </div>
       </div>
     </div>
+
+    <!-- Study Section -->
+    <section class="section-grid" id="study">
+      <div class="section-left">
+        <h2 class="section-title">Study</h2>
+      </div>
+      <div class="section-right">
+
+        <!-- 学年切り替えボタン -->
+        <div class="tabs-wrapper">
+          <div class="tab-buttons study-tabs">
+            <button class="tab-btn active" onclick="switchTab(event, 'study-y1')">1年次</button>
+            <button class="tab-btn" onclick="switchTab(event, 'study-y2')">2年次</button>
+            <button class="tab-btn" onclick="switchTab(event, 'study-y3')">3年次</button>
+            <button class="tab-btn" onclick="switchTab(event, 'study-y4')">4年次</button>
+          </div>
+        </div>
+
+
+        <div id="study-y1" class="tab-content active">
+          <div class="study-cat c-infra">
+            <h4 class="study-cat-title">インフラ・セキュリティ</h4>
+            <div class="study-chips">
+              <span class="study-chip c-infra">ネットワーク<small>OSI参照モデル・機器・プロトコル</small></span>
+              <span class="study-chip c-infra">Linux<small>コマンド・サーバ構築・AWS</small></span>
+              <span class="study-chip c-infra">情報セキュリティ<small>攻撃手法・脆弱性</small></span>
+            </div>
+          </div>
+          <div class="study-cat c-dev">
+            <h4 class="study-cat-title">開発・Web</h4>
+            <div class="study-chips">
+              <span class="study-chip c-dev">Web技術<small>HTML・CSS・JavaScript</small></span>
+              <span class="study-chip c-dev">プログラミング基礎<small>Python</small></span>
+              <span class="study-chip c-dev">オブジェクト指向<small>Python</small></span>
+              <span class="study-chip c-dev">アルゴリズムとデータ構造<small>探索アルゴリズム</small></span>
+              <span class="study-chip c-dev">システム開発概念<small>要件定義・設計・開発</small></span>
+            </div>
+          </div>
+          <div class="study-cat c-data">
+            <h4 class="study-cat-title">データ</h4>
+            <div class="study-chips">
+              <span class="study-chip c-data">データベース<small>MySQL・正規化</small></span>
+              <span class="study-chip c-data">ビジネス統計<small>データ可視化・回帰分析</small></span>
+            </div>
+          </div>
+          <div class="study-cat c-iot">
+            <h4 class="study-cat-title">IoT・ロボット</h4>
+            <div class="study-chips">
+              <span class="study-chip c-iot">IoT技術<small>デバイス</small></span>
+            </div>
+          </div>
+          <div class="study-cat c-biz">
+            <h4 class="study-cat-title">ビジネス・PM・実習</h4>
+            <div class="study-chips">
+              <span class="study-chip c-biz">企業経営と情報戦略<small>マネジメント</small></span>
+              <span class="study-chip c-biz">インターネット関連法<small>著作権・個人情報・憲法</small></span>
+              <span class="study-chip c-biz">Office<small>Word・Excel</small></span>
+            </div>
+          </div>
+
+        </div>
+
+        <div id="study-y2" class="tab-content">
+          <div class="study-cat c-infra">
+            <h4 class="study-cat-title">インフラ・セキュリティ</h4>
+            <div class="study-chips">
+              <span class="study-chip c-infra">クラウド開発<small>AWS</small></span>
+              <span class="study-chip c-infra">セキュア開発<small>攻撃対策</small></span>
+            </div>
+          </div>
+          <div class="study-cat c-dev">
+            <h4 class="study-cat-title">開発・Web</h4>
+            <div class="study-chips">
+              <span class="study-chip c-dev">Webアプリケーション<small>Node.js</small></span>
+              <span class="study-chip c-dev">WebAPI<small>HTTP・API</small></span>
+              <span class="study-chip c-dev">モバイルアプリ開発<small>iOS・Swift</small></span>
+              <span class="study-chip c-dev">UML<small>ユースケース図・クラス図・シーケンス図</small></span>
+              <span class="study-chip c-dev">テスト技法<small>draw.io</small></span>
+              <span class="study-chip c-dev">アジャイル開発<small>スクラム</small></span>
+            </div>
+          </div>
+          <div class="study-cat c-iot">
+            <h4 class="study-cat-title">IoT・ロボット</h4>
+            <div class="study-chips">
+              <span class="study-chip c-iot">IoT開発<small>Raspberry Pi</small></span>
+              <span class="study-chip c-iot">ロボティクス<small>ロボット・電子回路</small></span>
+            </div>
+          </div>
+          <div class="study-cat c-biz">
+            <h4 class="study-cat-title">ビジネス・PM・実習</h4>
+            <div class="study-chips">
+              <span class="study-chip c-biz">RPA<small>Power Automate Desktop</small></span>
+              <span class="study-chip c-biz">コンセプチュアルスキル<small>ロジカルシンキング</small></span>
+            </div>
+          </div>
+
+        </div>
+
+        <div id="study-y3" class="tab-content">
+          <div class="study-cat c-data">
+            <h4 class="study-cat-title">データ</h4>
+            <div class="study-chips">
+              <span class="study-chip c-data">データベース実習<small>論理設計・物理設計・正規化</small></span>
+              <span class="study-chip c-data">機械学習と深層学習<small>人工知能・機械学習</small></span>
+              <span class="study-chip c-data">データ可視化<small>Google Colab</small></span>
+            </div>
+          </div>
+          <div class="study-cat c-biz">
+            <h4 class="study-cat-title">ビジネス・PM・実習</h4>
+            <div class="study-chips">
+              <span class="study-chip c-biz">プロジェクト管理ツール実習<small>WBS</small></span>
+              <span class="study-chip c-biz">PM概論・各論<small>PMBOK</small></span>
+              <span class="study-chip c-biz">PM実践演習<small>ポートフォリオ</small></span>
+              <span class="study-chip c-biz">開発プロジェクト実習<small>チーム開発</small></span>
+              <span class="study-chip c-biz">企業連携プロジェクト実習<small>チーム開発</small></span>
+              <span class="study-chip c-biz">ビジネス創出応用<small>KJ法・ロジックツリー・5WHYs</small></span>
+            </div>
+          </div>
+
+        </div>
+
+        <div id="study-y4" class="tab-content">
+          <p class="study-upcoming">これから学習予定です。学習が進み次第、随時追加します。</p>
+        </div>
+
+      </div>
+    </section>
 
     <!-- Contact Section -->
     <section class="section-grid" id="contact">
