@@ -2116,3 +2116,39 @@ footer {
   background: var(--cat);
   opacity: 0.25;
 }
+
+/* ===== スマホ最適化（追加分） ===== */
+@media (max-width: 768px) {
+  /* ヘッダー：ロゴとナビが1行に収まるように */
+  .header-inner { gap: 0.75rem; flex-wrap: wrap; }
+  .logo { font-size: 1.15rem; }
+  nav { gap: 0.9rem; }
+  nav a { font-size: 0.82rem; }
+
+  /* トップ：志望職種 */
+  .hero { padding-top: 6rem; }
+  .hero-role { font-size: 1.6rem; gap: 0.6rem; }
+  .hero-target { font-size: 0.72rem; padding: 0.15rem 0.7rem; }
+
+  /* Study：年次タブは4つを1行に */
+  .tab-buttons.study-tabs { flex-wrap: nowrap; }
+  .tab-buttons.study-tabs .tab-btn { flex: 1 1 0; padding: 0.6rem 0.2rem; font-size: 0.85rem; }
+
+  /* Study：科目チップは横いっぱい、名前＋補足を折り返し表示 */
+  .study-cat { margin-bottom: 1.25rem; }
+  .study-chips { gap: 0.4rem; }
+  .study-chip {
+    width: 100%;
+    flex-wrap: wrap;
+    gap: 0.1rem 0.6rem;
+    padding: 0.55rem 0.8rem;
+    font-size: 0.95rem;
+  }
+  .study-chip small { font-size: 0.78rem; }
+}
+@media (max-width: 380px) {
+  .logo { font-size: 1rem; }
+  nav { gap: 0.7rem; }
+  nav a { font-size: 0.75rem; }
+  .hero-title { font-size: 2.3rem; }
+}
