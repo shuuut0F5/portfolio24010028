@@ -202,7 +202,7 @@
             <div class="project-card-actions">
               <button type="button" class="link-btn primary" onclick="event.stopPropagation(); openModal('modal-project2')">詳細を見る →</button>
               <button type="button" class="link-btn btn-verify" onclick="event.stopPropagation(); openModal('modal-project2', 'result2')">動作確認を見る ➔</button>
-              <span class="link-btn disabled" aria-disabled="true" onclick="event.stopPropagation()">GitHub（準備中）</span>
+              <a href="https://github.com/shuuut0F5/portfolio24010028/tree/main/terraform-lxd-auto-env" target="_blank" rel="noopener noreferrer" class="link-btn btn-github" onclick="event.stopPropagation()">GitHub ↗</a>
               <div class="link-buttons" data-project="project2" style="display:none;"></div>
             </div>
           </div>
@@ -885,7 +885,7 @@ lxc config device add web-3 http proxy listen=tcp:0.0.0.0:8083 connect=tcp:127.0
             <p class="works-project-desc">Nginx・PHP-FPM・MySQL・Redis の4層構成を Docker Compose で定義し、Ansible で自動デプロイしたプロジェクトです。</p>
             <div class="link-bar">
               <button type="button" class="link-btn primary" onclick="scrollToResult('result2')">↓ 動作結果を見る</button>
-              <span class="link-btn disabled" aria-disabled="true">GitHub（準備中）</span>
+              <a href="https://github.com/shuuut0F5/portfolio24010028/tree/main/terraform-lxd-auto-env" target="_blank" rel="noopener noreferrer" class="link-btn btn-github">GitHub リポジトリを見る ↗</a>
               <div class="link-buttons" data-project="project2" style="display:none;"></div>
             </div>
           </div>
@@ -1205,10 +1205,10 @@ RUN apt-get update && apt-get install -y libssl-dev \
               <!-- GitHub誘導バナー -->
               <div class="github-guide-banner">
                 <div class="github-guide-text">
-                  <strong>💡 詳細な構築手順・Ansible Playbook・構成ファイル全文は GitHub にて順次公開予定です</strong><br>
-                  マルチコンテナ定義や運用Playbookの公開準備を進めています。
+                  <strong>💡 構成ファイルや手順は GitHub リポジトリで公開しています（Docker × Ansible の構成ファイルは順次追加予定）</strong><br>
+                  マルチコンテナ定義や運用Playbookも順次追加していきます。
                 </div>
-                <span class="link-btn disabled" aria-disabled="true">GitHub（準備中）</span>
+                <a href="https://github.com/shuuut0F5/portfolio24010028/tree/main/terraform-lxd-auto-env" target="_blank" rel="noopener noreferrer" class="link-btn btn-github">GitHub リポジトリへ ↗</a>
               </div>
 
               <div class="timeline">
@@ -1345,9 +1345,9 @@ curl http://deploy-host-2/health</code></pre>
               <!-- GitHub誘導フッターバナー -->
               <div class="github-guide-banner" style="margin-top: 2rem;">
                 <div class="github-guide-text">
-                  <strong>📁 各ステップの詳細コマンドやAnsible Playbookの完全版はリポジトリ公開準備中です</strong>
+                  <strong>📁 各ステップの詳細コマンドやAnsible Playbookの完全版は、リポジトリへ順次追加します</strong>
                 </div>
-                <span class="link-btn disabled" aria-disabled="true">GitHub（準備中）</span>
+                <a href="https://github.com/shuuut0F5/portfolio24010028/tree/main/terraform-lxd-auto-env" target="_blank" rel="noopener noreferrer" class="link-btn btn-github">GitHub リポジトリへ ↗</a>
               </div>
             </div>
           </div>
@@ -1733,7 +1733,7 @@ curl http://deploy-host-2/health</code></pre>
     // 空のままのボタンは「準備中」と表示されます（デモは空なら非表示）。
     const PROJECT_LINKS = {
       project1: { github: 'https://github.com/shuuut0F5/portfolio24010028/tree/main/terraform-lxd-auto-env', demo: '' },
-      project2: { github: '', demo: '' }
+      project2: { github: 'https://github.com/shuuut0F5/portfolio24010028/tree/main/terraform-lxd-auto-env', demo: '' }
     };
 
     function renderProjectLinks() {
