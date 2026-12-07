@@ -2000,3 +2000,119 @@ footer {
     justify-content: center;
   }
 }
+
+/* Hero: 志望職種の強調 */
+.hero-target {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  background: var(--text-main);
+  color: var(--bg);
+  padding: 0.2rem 0.9rem;
+  border-radius: 99px;
+  line-height: 1.6;
+}
+.hero-role {
+  font-size: 2.4rem;
+  line-height: 1.3;
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+}
+.hero-role-sub {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin-bottom: 1rem;
+}
+@media (max-width: 1024px) {
+  .hero-role { font-size: 1.9rem; }
+}
+@media (max-width: 768px) {
+  .hero-role { font-size: 1.5rem; }
+  .hero-role-sub { font-size: 0.9rem; }
+}
+
+/* Study: コンパクト表示 */
+.study-legend { margin-bottom: 1rem; }
+.study-chips { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.study-chip {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  padding: 0.4rem 0.85rem;
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  line-height: 1.5;
+}
+.study-chip { border-left-width: 4px; }
+.study-chip.c-infra { border-left-color: #2563eb; }
+.study-chip.c-dev { border-left-color: #16a34a; }
+.study-chip.c-data { border-left-color: #7c3aed; }
+.study-chip.c-iot { border-left-color: #ea580c; }
+.study-chip.c-biz { border-left-color: #64748b; }
+.study-chip small {
+  font-size: 0.75rem;
+  font-weight: 400;
+  color: var(--text-muted-dark);
+}
+
+/* Study: 分野の凡例 */
+.study-key {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.25rem;
+  margin: -0.5rem 0 1.25rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--text-muted-dark);
+}
+.study-key li {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+.study-key li::before {
+  content: '';
+  width: 4px;
+  height: 1.1em;
+  border-radius: 2px;
+  background: var(--key, #64748b);
+}
+.study-key .c-infra { --key: #2563eb; }
+.study-key .c-dev   { --key: #16a34a; }
+.study-key .c-data  { --key: #7c3aed; }
+.study-key .c-iot   { --key: #ea580c; }
+.study-key .c-biz   { --key: #64748b; }
+
+/* Study: 分野ごとのグループ表示 */
+.study-cat { margin-bottom: 1.5rem; --cat: #64748b; }
+.study-cat:last-child { margin-bottom: 0; }
+.study-cat.c-infra { --cat: #2563eb; }
+.study-cat.c-dev   { --cat: #16a34a; }
+.study-cat.c-data  { --cat: #7c3aed; }
+.study-cat.c-iot   { --cat: #ea580c; }
+.study-cat.c-biz   { --cat: #64748b; }
+.study-cat-title {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 0.6rem;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--cat);
+}
+.study-cat-title::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--cat);
+  opacity: 0.25;
+}
