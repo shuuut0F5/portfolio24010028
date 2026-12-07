@@ -2164,3 +2164,35 @@ footer {
   footer { padding: 3rem 0 2.5rem; }
   .footer-logo { font-size: 2.6rem; }
 }
+
+/* ===== Study：スマホのみ分野ごとに折りたたみ ===== */
+.study-toggle { display: none; }
+@media (max-width: 768px) {
+  .study-cat-title {
+    cursor: pointer;
+    user-select: none;
+    -webkit-tap-highlight-color: transparent;
+    padding: 0.35rem 0;
+  }
+  .study-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: 0.75rem;
+    font-weight: 700;
+  }
+  .study-toggle::after {
+    content: '';
+    width: 0.45rem;
+    height: 0.45rem;
+    border-right: 2px solid currentColor;
+    border-bottom: 2px solid currentColor;
+    transform: rotate(45deg) translateY(-2px);
+    transition: transform 0.2s ease;
+  }
+  .study-cat.collapsed .study-toggle::after {
+    transform: rotate(-45deg);
+  }
+  .study-cat.collapsed .study-chips { display: none; }
+  .study-cat.collapsed { margin-bottom: 0.5rem; }
+}
